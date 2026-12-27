@@ -11,8 +11,8 @@ const LANGS = ["no","en","ar"];          // احذف لغة إذا لا تحتا
 const L = (no,en,ar) => ({no,en,ar});
 
 const CONTACT = {
-  whatsapp: "",   // مثال: "47XXXXXXXX" بدون + (فارغ = يختفي زر الواتساب)
-  email: "",      // إيميلك
+  whatsapp: "+97256*******",   // مثال: "47XXXXXXXX" بدون + (فارغ = يختفي زر الواتساب)
+  email: "maan@gmail.com",      // إيميلك
   formEndpoint: "" // رابط من خدمة نماذج مثل Formspree (فارغ = يفتح واتساب أو الإيميل)
 };
 
