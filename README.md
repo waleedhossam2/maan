@@ -1,6 +1,6 @@
-## 🌐 الموقع
-[افتح الموقع](https://USERNAME.github.io/REPO-NAME/)
 
+## 🌐 الموقع
+[افتح الموقع](https://waleedhossam2.github.io/maan/)
 # ma'an — قالب مواقع للمشاريع الصغيرة
 
 ## التشغيل
